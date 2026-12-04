@@ -1,0 +1,9 @@
+{
+  "faceValue": 1000.0,
+  "couponRate": 0.06,
+  "issueDate": "2023-01-01",
+  "maturityDate": "2033-01-01",
+  "settlementDate": "2023-01-01",
+  "frequency": "SEMI_ANNUAL",
+  "dayCountConvention": "ACT_365"
+}

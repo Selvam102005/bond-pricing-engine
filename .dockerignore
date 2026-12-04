@@ -1,0 +1,7 @@
+target/
+.m2-repository/
+.git/
+.vscode/
+*.iml
+*.log
+Yubi Assignment.pdf

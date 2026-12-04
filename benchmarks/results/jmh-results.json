@@ -1,0 +1,4180 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 3.5585887654907324,
+            "scoreError" : 0.19680251410323907,
+            "scoreConfidence" : [
+                3.3617862513874934,
+                3.7553912795939715
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.4810382999578073,
+                "50.0" : 3.5294232342441805,
+                "90.0" : 3.652679143194391,
+                "95.0" : 3.652679143194391,
+                "99.0" : 3.652679143194391,
+                "99.9" : 3.652679143194391,
+                "99.99" : 3.652679143194391,
+                "99.999" : 3.652679143194391,
+                "99.9999" : 3.652679143194391,
+                "100.0" : 3.652679143194391
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.652679143194391,
+                    3.5296022534310887,
+                    3.4810382999578073
+                ],
+                [
+                    3.5292442150572723,
+                    3.5195439905505936,
+                    3.6394246907532417
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.2550170151505717,
+            "scoreError" : 0.034966380410092854,
+            "scoreConfidence" : [
+                0.2200506347404788,
+                0.28998339556066455
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.23043495327825322,
+                "50.0" : 0.2598239458312934,
+                "90.0" : 0.26444927508852045,
+                "95.0" : 0.26444927508852045,
+                "99.0" : 0.26444927508852045,
+                "99.9" : 0.26444927508852045,
+                "99.99" : 0.26444927508852045,
+                "99.999" : 0.26444927508852045,
+                "99.9999" : 0.26444927508852045,
+                "100.0" : 0.26444927508852045
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.26444927508852045,
+                    0.26051729791113526,
+                    0.25913059375145164
+                ],
+                [
+                    0.25449257317937607,
+                    0.23043495327825322,
+                    0.26107739769469307
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.0758670974682343,
+            "scoreError" : 0.009254868501693417,
+            "scoreConfidence" : [
+                0.06661222896654088,
+                0.08512196596992773
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.07026835113464895,
+                "50.0" : 0.07701231752494242,
+                "90.0" : 0.07944234530187771,
+                "95.0" : 0.07944234530187771,
+                "99.0" : 0.07944234530187771,
+                "99.9" : 0.07944234530187771,
+                "99.99" : 0.07944234530187771,
+                "99.999" : 0.07944234530187771,
+                "99.9999" : 0.07944234530187771,
+                "100.0" : 0.07944234530187771
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.07377515056280473,
+                    0.07769210276018965,
+                    0.07696713678676906
+                ],
+                [
+                    0.07026835113464895,
+                    0.07705749826311578,
+                    0.07944234530187771
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 1.4355201421835388,
+            "scoreError" : 0.07549889339019296,
+            "scoreConfidence" : [
+                1.3600212487933458,
+                1.5110190355737319
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.3862591353689202,
+                "50.0" : 1.4400474707257893,
+                "90.0" : 1.4591868963025028,
+                "95.0" : 1.4591868963025028,
+                "99.0" : 1.4591868963025028,
+                "99.9" : 1.4591868963025028,
+                "99.99" : 1.4591868963025028,
+                "99.999" : 1.4591868963025028,
+                "99.9999" : 1.4591868963025028,
+                "100.0" : 1.4591868963025028
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    1.4387349102787093,
+                    1.3862591353689202,
+                    1.4413600311728691
+                ],
+                [
+                    1.4588967230532186,
+                    1.4591868963025028,
+                    1.4286831569250125
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.12084676618598882,
+            "scoreError" : 0.007025806680003177,
+            "scoreConfidence" : [
+                0.11382095950598564,
+                0.127872572865992
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.11780208011780208,
+                "50.0" : 0.12060954430481224,
+                "90.0" : 0.12378916509374727,
+                "95.0" : 0.12378916509374727,
+                "99.0" : 0.12378916509374727,
+                "99.9" : 0.12378916509374727,
+                "99.99" : 0.12378916509374727,
+                "99.999" : 0.12378916509374727,
+                "99.9999" : 0.12378916509374727,
+                "100.0" : 0.12378916509374727
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.11902543221894321,
+                    0.11780208011780208,
+                    0.11914691610238859
+                ],
+                [
+                    0.12378916509374727,
+                    0.12324483107581582,
+                    0.12207217250723591
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.03793691975029715,
+            "scoreError" : 0.0022857515767480082,
+            "scoreConfidence" : [
+                0.035651168173549144,
+                0.040222671327045156
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.036542549474763944,
+                "50.0" : 0.03826489188678862,
+                "90.0" : 0.03868623923551974,
+                "95.0" : 0.03868623923551974,
+                "99.0" : 0.03868623923551974,
+                "99.9" : 0.03868623923551974,
+                "99.99" : 0.03868623923551974,
+                "99.999" : 0.03868623923551974,
+                "99.9999" : 0.03868623923551974,
+                "100.0" : 0.03868623923551974
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.036542549474763944,
+                    0.03820593722843378,
+                    0.037386394464867835
+                ],
+                [
+                    0.03832384654514345,
+                    0.03868623923551974,
+                    0.03847655155305417
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.6773507357367485,
+            "scoreError" : 0.09640928912411977,
+            "scoreConfidence" : [
+                0.5809414466126288,
+                0.7737600248608683
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6231932780499485,
+                "50.0" : 0.689468980736472,
+                "90.0" : 0.7090262488468063,
+                "95.0" : 0.7090262488468063,
+                "99.0" : 0.7090262488468063,
+                "99.9" : 0.7090262488468063,
+                "99.99" : 0.7090262488468063,
+                "99.999" : 0.7090262488468063,
+                "99.9999" : 0.7090262488468063,
+                "100.0" : 0.7090262488468063
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.676931934406416,
+                    0.7025897519174558,
+                    0.6231932780499485
+                ],
+                [
+                    0.7090262488468063,
+                    0.7020060270665281,
+                    0.6503571741333367
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.05910809884873339,
+            "scoreError" : 0.005013765958555509,
+            "scoreConfidence" : [
+                0.05409433289017788,
+                0.0641218648072889
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.055638256672592874,
+                "50.0" : 0.05968177751660962,
+                "90.0" : 0.06038943520247738,
+                "95.0" : 0.06038943520247738,
+                "99.0" : 0.06038943520247738,
+                "99.9" : 0.06038943520247738,
+                "99.99" : 0.06038943520247738,
+                "99.999" : 0.06038943520247738,
+                "99.9999" : 0.06038943520247738,
+                "100.0" : 0.06038943520247738
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.059756654897702696,
+                    0.05960690013551654,
+                    0.06036722068808421
+                ],
+                [
+                    0.05889012549602664,
+                    0.06038943520247738,
+                    0.055638256672592874
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.01883870381565105,
+            "scoreError" : 0.0013109209883024103,
+            "scoreConfidence" : [
+                0.01752778282734864,
+                0.020149624803953457
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.01826535615547893,
+                "50.0" : 0.018940997778140164,
+                "90.0" : 0.019499894355990015,
+                "95.0" : 0.019499894355990015,
+                "99.0" : 0.019499894355990015,
+                "99.9" : 0.019499894355990015,
+                "99.99" : 0.019499894355990015,
+                "99.999" : 0.019499894355990015,
+                "99.9999" : 0.019499894355990015,
+                "100.0" : 0.019499894355990015
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.01905283502708518,
+                    0.019499894355990015,
+                    0.018982439846200728
+                ],
+                [
+                    0.018332141799071854,
+                    0.018899555710079598,
+                    0.01826535615547893
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.7048512249375208,
+            "scoreError" : 0.04065803736627664,
+            "scoreConfidence" : [
+                0.6641931875712442,
+                0.7455092623037974
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6882109549166091,
+                "50.0" : 0.7036276344847086,
+                "90.0" : 0.7269481513664474,
+                "95.0" : 0.7269481513664474,
+                "99.0" : 0.7269481513664474,
+                "99.9" : 0.7269481513664474,
+                "99.99" : 0.7269481513664474,
+                "99.999" : 0.7269481513664474,
+                "99.9999" : 0.7269481513664474,
+                "100.0" : 0.7269481513664474
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.7128808654827451,
+                    0.6966775398051932,
+                    0.6882109549166091
+                ],
+                [
+                    0.7105777291642239,
+                    0.6938121088899061,
+                    0.7269481513664474
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.10207477905478819,
+            "scoreError" : 0.0061919897920910015,
+            "scoreConfidence" : [
+                0.0958827892626972,
+                0.10826676884687919
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.09999274444475315,
+                "50.0" : 0.10104723375611019,
+                "90.0" : 0.1057180596452782,
+                "95.0" : 0.1057180596452782,
+                "99.0" : 0.1057180596452782,
+                "99.9" : 0.1057180596452782,
+                "99.99" : 0.1057180596452782,
+                "99.999" : 0.1057180596452782,
+                "99.9999" : 0.1057180596452782,
+                "100.0" : 0.1057180596452782
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.10111086383924957,
+                    0.10081688552452954,
+                    0.1009836036729708
+                ],
+                [
+                    0.09999274444475315,
+                    0.1057180596452782,
+                    0.10382651720194787
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.033829728866887704,
+            "scoreError" : 0.001890203585719176,
+            "scoreConfidence" : [
+                0.03193952528116853,
+                0.03571993245260688
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.033250385640295844,
+                "50.0" : 0.03354401023300205,
+                "90.0" : 0.034985653602436516,
+                "95.0" : 0.034985653602436516,
+                "99.0" : 0.034985653602436516,
+                "99.9" : 0.034985653602436516,
+                "99.99" : 0.034985653602436516,
+                "99.999" : 0.034985653602436516,
+                "99.9999" : 0.034985653602436516,
+                "100.0" : 0.034985653602436516
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.03336479654042692,
+                    0.03347626502740756,
+                    0.033250385640295844
+                ],
+                [
+                    0.034985653602436516,
+                    0.03428951695216284,
+                    0.03361175543859653
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.38366216337106457,
+            "scoreError" : 0.03029078340736062,
+            "scoreConfidence" : [
+                0.35337137996370394,
+                0.4139529467784252
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3650774375212963,
+                "50.0" : 0.3836566674057962,
+                "90.0" : 0.39761837681786527,
+                "95.0" : 0.39761837681786527,
+                "99.0" : 0.39761837681786527,
+                "99.9" : 0.39761837681786527,
+                "99.99" : 0.39761837681786527,
+                "99.999" : 0.39761837681786527,
+                "99.9999" : 0.39761837681786527,
+                "100.0" : 0.39761837681786527
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.39761837681786527,
+                    0.38195633773499227,
+                    0.38384820593664404
+                ],
+                [
+                    0.3650774375212963,
+                    0.38346512887494827,
+                    0.3900074933406408
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.04885536823732612,
+            "scoreError" : 0.005229868268635678,
+            "scoreConfidence" : [
+                0.043625499968690445,
+                0.054085236505961795
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.04626175913853194,
+                "50.0" : 0.04988403306829383,
+                "90.0" : 0.05036282270182625,
+                "95.0" : 0.05036282270182625,
+                "99.0" : 0.05036282270182625,
+                "99.9" : 0.05036282270182625,
+                "99.99" : 0.05036282270182625,
+                "99.999" : 0.05036282270182625,
+                "99.9999" : 0.05036282270182625,
+                "100.0" : 0.05036282270182625
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.046668425702714914,
+                    0.04979689489019575,
+                    0.05036282270182625
+                ],
+                [
+                    0.04626175913853194,
+                    0.05007113574429598,
+                    0.04997117124639191
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.016608759049292945,
+            "scoreError" : 0.0013079794509343347,
+            "scoreConfidence" : [
+                0.015300779598358611,
+                0.01791673850022728
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.01607363856281373,
+                "50.0" : 0.016592696072346313,
+                "90.0" : 0.017341671914677094,
+                "95.0" : 0.017341671914677094,
+                "99.0" : 0.017341671914677094,
+                "99.9" : 0.017341671914677094,
+                "99.99" : 0.017341671914677094,
+                "99.999" : 0.017341671914677094,
+                "99.9999" : 0.017341671914677094,
+                "100.0" : 0.017341671914677094
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.01607363856281373,
+                    0.016706010096553703,
+                    0.016190971873286046
+                ],
+                [
+                    0.01686087980028818,
+                    0.017341671914677094,
+                    0.016479382048138928
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.22409062775701205,
+            "scoreError" : 0.017163233078311704,
+            "scoreConfidence" : [
+                0.20692739467870036,
+                0.24125386083532374
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.21311456755836297,
+                "50.0" : 0.2261268536302184,
+                "90.0" : 0.2302823340573692,
+                "95.0" : 0.2302823340573692,
+                "99.0" : 0.2302823340573692,
+                "99.9" : 0.2302823340573692,
+                "99.99" : 0.2302823340573692,
+                "99.999" : 0.2302823340573692,
+                "99.9999" : 0.2302823340573692,
+                "100.0" : 0.2302823340573692
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.2302823340573692,
+                    0.22142807672554166,
+                    0.21311456755836297
+                ],
+                [
+                    0.22746508094036152,
+                    0.2251974781686028,
+                    0.227056229091834
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.02521515206839779,
+            "scoreError" : 0.00279974564270759,
+            "scoreConfidence" : [
+                0.022415406425690197,
+                0.02801489771110538
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.023824065914614955,
+                "50.0" : 0.025426713304692275,
+                "90.0" : 0.026371168933702196,
+                "95.0" : 0.026371168933702196,
+                "99.0" : 0.026371168933702196,
+                "99.9" : 0.026371168933702196,
+                "99.99" : 0.026371168933702196,
+                "99.999" : 0.026371168933702196,
+                "99.9999" : 0.026371168933702196,
+                "100.0" : 0.026371168933702196
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.025113264520523523,
+                    0.025740162088861027,
+                    0.023824065914614955
+                ],
+                [
+                    0.024281786173464357,
+                    0.026371168933702196,
+                    0.02596046477922068
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.008324002710002968,
+            "scoreError" : 4.848102612306705E-4,
+            "scoreConfidence" : [
+                0.007839192448772297,
+                0.00880881297123364
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.008145172260007223,
+                "50.0" : 0.008302412955988162,
+                "90.0" : 0.008553926133262899,
+                "95.0" : 0.008553926133262899,
+                "99.0" : 0.008553926133262899,
+                "99.9" : 0.008553926133262899,
+                "99.99" : 0.008553926133262899,
+                "99.999" : 0.008553926133262899,
+                "99.9999" : 0.008553926133262899,
+                "100.0" : 0.008553926133262899
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.008198193219742456,
+                    0.008553926133262899,
+                    0.008145172260007223
+                ],
+                [
+                    0.008464820207218799,
+                    0.008175271747552568,
+                    0.008406632692233866
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 2.951580723170656,
+            "scoreError" : 0.2933947782577607,
+            "scoreConfidence" : [
+                2.6581859449128955,
+                3.2449755014284167
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.7537700439274486,
+                "50.0" : 2.976933301587281,
+                "90.0" : 3.0452687232204982,
+                "95.0" : 3.0452687232204982,
+                "99.0" : 3.0452687232204982,
+                "99.9" : 3.0452687232204982,
+                "99.99" : 3.0452687232204982,
+                "99.999" : 3.0452687232204982,
+                "99.9999" : 3.0452687232204982,
+                "100.0" : 3.0452687232204982
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    2.9923539758436504,
+                    2.7537700439274486,
+                    3.0209517961473655
+                ],
+                [
+                    2.9356271725540615,
+                    3.0452687232204982,
+                    2.9615126273309125
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 3.0532515472214947,
+            "scoreError" : 0.267647267652222,
+            "scoreConfidence" : [
+                2.785604279569273,
+                3.3208988148737166
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.9608746012314064,
+                "50.0" : 3.0356972318202073,
+                "90.0" : 3.1667580193721023,
+                "95.0" : 3.1667580193721023,
+                "99.0" : 3.1667580193721023,
+                "99.9" : 3.1667580193721023,
+                "99.99" : 3.1667580193721023,
+                "99.999" : 3.1667580193721023,
+                "99.9999" : 3.1667580193721023,
+                "100.0" : 3.1667580193721023
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    2.963381323365532,
+                    3.083938497731608,
+                    2.987455965908807
+                ],
+                [
+                    3.1571008757195123,
+                    3.1667580193721023,
+                    2.9608746012314064
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 3.120453631436939,
+            "scoreError" : 0.41760757371444646,
+            "scoreConfidence" : [
+                2.7028460577224926,
+                3.5380612051513856
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.888297091279232,
+                "50.0" : 3.116279390600054,
+                "90.0" : 3.2924871818083896,
+                "95.0" : 3.2924871818083896,
+                "99.0" : 3.2924871818083896,
+                "99.9" : 3.2924871818083896,
+                "99.99" : 3.2924871818083896,
+                "99.999" : 3.2924871818083896,
+                "99.9999" : 3.2924871818083896,
+                "100.0" : 3.2924871818083896
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.0742773108975485,
+                    2.888297091279232,
+                    3.1582814703025592
+                ],
+                [
+                    3.2924871818083896,
+                    3.258348798931037,
+                    3.0510299354028674
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 2.8972192368861633,
+            "scoreError" : 0.45793973454950704,
+            "scoreConfidence" : [
+                2.4392795023366562,
+                3.3551589714356704
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.677689976073744,
+                "50.0" : 2.9312528198188956,
+                "90.0" : 3.084641820432985,
+                "95.0" : 3.084641820432985,
+                "99.0" : 3.084641820432985,
+                "99.9" : 3.084641820432985,
+                "99.99" : 3.084641820432985,
+                "99.999" : 3.084641820432985,
+                "99.9999" : 3.084641820432985,
+                "100.0" : 3.084641820432985
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.031197710079575,
+                    2.7272802750928853,
+                    2.9103074222011704
+                ],
+                [
+                    3.084641820432985,
+                    2.677689976073744,
+                    2.952198217436621
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 3.019236454125142,
+            "scoreError" : 0.23400871785284086,
+            "scoreConfidence" : [
+                2.7852277362723012,
+                3.253245171977983
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.8935292965108568,
+                "50.0" : 3.029213895976703,
+                "90.0" : 3.115744839402065,
+                "95.0" : 3.115744839402065,
+                "99.0" : 3.115744839402065,
+                "99.9" : 3.115744839402065,
+                "99.99" : 3.115744839402065,
+                "99.999" : 3.115744839402065,
+                "99.9999" : 3.115744839402065,
+                "100.0" : 3.115744839402065
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.0780654083864816,
+                    2.8935292965108568,
+                    2.9868787241609773
+                ],
+                [
+                    3.071549067792429,
+                    2.969651388498043,
+                    3.115744839402065
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 3.1822403214638944,
+            "scoreError" : 0.168318402131346,
+            "scoreConfidence" : [
+                3.013921919332548,
+                3.3505587235952405
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.1250011080698017,
+                "50.0" : 3.1619016125736454,
+                "90.0" : 3.2743938298708013,
+                "95.0" : 3.2743938298708013,
+                "99.0" : 3.2743938298708013,
+                "99.9" : 3.2743938298708013,
+                "99.99" : 3.2743938298708013,
+                "99.999" : 3.2743938298708013,
+                "99.9999" : 3.2743938298708013,
+                "100.0" : 3.2743938298708013
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.1596288005261544,
+                    3.2370425920354298,
+                    3.2743938298708013
+                ],
+                [
+                    3.1641744246211365,
+                    3.1250011080698017,
+                    3.133201173660042
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 3.1279766837387144,
+            "scoreError" : 0.36318014117554726,
+            "scoreConfidence" : [
+                2.7647965425631673,
+                3.4911568249142615
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.955217722275716,
+                "50.0" : 3.114247694415738,
+                "90.0" : 3.2890755809414314,
+                "95.0" : 3.2890755809414314,
+                "99.0" : 3.2890755809414314,
+                "99.9" : 3.2890755809414314,
+                "99.99" : 3.2890755809414314,
+                "99.999" : 3.2890755809414314,
+                "99.9999" : 3.2890755809414314,
+                "100.0" : 3.2890755809414314
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.2890755809414314,
+                    3.247723414994475,
+                    3.055711242463912
+                ],
+                [
+                    3.1727841463675643,
+                    3.0473479953891878,
+                    2.955217722275716
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 3.1893549976113356,
+            "scoreError" : 0.3264336828090434,
+            "scoreConfidence" : [
+                2.8629213148022923,
+                3.515788680420379
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.00086151777455,
+                "50.0" : 3.194190741126062,
+                "90.0" : 3.366082858749787,
+                "95.0" : 3.366082858749787,
+                "99.0" : 3.366082858749787,
+                "99.9" : 3.366082858749787,
+                "99.99" : 3.366082858749787,
+                "99.999" : 3.366082858749787,
+                "99.9999" : 3.366082858749787,
+                "100.0" : 3.366082858749787
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.366082858749787,
+                    3.00086151777455,
+                    3.173246476829308
+                ],
+                [
+                    3.2075576500622436,
+                    3.207525255410894,
+                    3.18085622684123
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 3.1096320870107945,
+            "scoreError" : 0.14469393067148426,
+            "scoreConfidence" : [
+                2.9649381563393105,
+                3.2543260176822786
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.038441734619828,
+                "50.0" : 3.1041228718755063,
+                "90.0" : 3.186349814465515,
+                "95.0" : 3.186349814465515,
+                "99.0" : 3.186349814465515,
+                "99.9" : 3.186349814465515,
+                "99.99" : 3.186349814465515,
+                "99.999" : 3.186349814465515,
+                "99.9999" : 3.186349814465515,
+                "100.0" : 3.186349814465515
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    3.117330983225642,
+                    3.143474637154812,
+                    3.038441734619828
+                ],
+                [
+                    3.090914760525371,
+                    3.186349814465515,
+                    3.0812805920736004
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.6825846832628212,
+            "scoreError" : 0.05063864791780275,
+            "scoreConfidence" : [
+                0.6319460353450185,
+                0.7332233311806239
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.661813760472619,
+                "50.0" : 0.6851534546261175,
+                "90.0" : 0.7000501544488693,
+                "95.0" : 0.7000501544488693,
+                "99.0" : 0.7000501544488693,
+                "99.9" : 0.7000501544488693,
+                "99.99" : 0.7000501544488693,
+                "99.999" : 0.7000501544488693,
+                "99.9999" : 0.7000501544488693,
+                "100.0" : 0.7000501544488693
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.6985569267318564,
+                    0.7000501544488693,
+                    0.6647803486713467
+                ],
+                [
+                    0.6975776308472711,
+                    0.6727292784049639,
+                    0.661813760472619
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.05027257539512736,
+            "scoreError" : 0.003562714323621762,
+            "scoreConfidence" : [
+                0.0467098610715056,
+                0.053835289718749124
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.048530774136088986,
+                "50.0" : 0.05038778328894986,
+                "90.0" : 0.05208998067176776,
+                "95.0" : 0.05208998067176776,
+                "99.0" : 0.05208998067176776,
+                "99.9" : 0.05208998067176776,
+                "99.99" : 0.05208998067176776,
+                "99.999" : 0.05208998067176776,
+                "99.9999" : 0.05208998067176776,
+                "100.0" : 0.05208998067176776
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.048530774136088986,
+                    0.05097993131580724,
+                    0.049259199669200504
+                ],
+                [
+                    0.05208998067176776,
+                    0.05068792237665237,
+                    0.05008764420124735
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.018081501888737906,
+            "scoreError" : 9.812638129729273E-4,
+            "scoreConfidence" : [
+                0.017100238075764978,
+                0.019062765701710834
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.017596076171123947,
+                "50.0" : 0.018153429677987415,
+                "90.0" : 0.018449595297755774,
+                "95.0" : 0.018449595297755774,
+                "99.0" : 0.018449595297755774,
+                "99.9" : 0.018449595297755774,
+                "99.99" : 0.018449595297755774,
+                "99.999" : 0.018449595297755774,
+                "99.9999" : 0.018449595297755774,
+                "100.0" : 0.018449595297755774
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.01827908834074177,
+                    0.017596076171123947,
+                    0.01802777101523306
+                ],
+                [
+                    0.01838354838490887,
+                    0.018449595297755774,
+                    0.01775293212266402
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.26648202490008965,
+            "scoreError" : 0.0324626604703257,
+            "scoreConfidence" : [
+                0.23401936442976395,
+                0.29894468537041535
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.2443140912338911,
+                "50.0" : 0.2696830565559425,
+                "90.0" : 0.27638957653806917,
+                "95.0" : 0.27638957653806917,
+                "99.0" : 0.27638957653806917,
+                "99.9" : 0.27638957653806917,
+                "99.99" : 0.27638957653806917,
+                "99.999" : 0.27638957653806917,
+                "99.9999" : 0.27638957653806917,
+                "100.0" : 0.27638957653806917
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.26525171009733967,
+                    0.27638957653806917,
+                    0.2443140912338911
+                ],
+                [
+                    0.2735706584193529,
+                    0.2676527862149048,
+                    0.27171332689698025
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.02482913729509734,
+            "scoreError" : 0.002840181355544747,
+            "scoreConfidence" : [
+                0.021988955939552593,
+                0.027669318650642087
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.023454241350092105,
+                "50.0" : 0.024982608612138968,
+                "90.0" : 0.026243055887119893,
+                "95.0" : 0.026243055887119893,
+                "99.0" : 0.026243055887119893,
+                "99.9" : 0.026243055887119893,
+                "99.99" : 0.026243055887119893,
+                "99.999" : 0.026243055887119893,
+                "99.9999" : 0.026243055887119893,
+                "100.0" : 0.026243055887119893
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.026243055887119893,
+                    0.024702432381751956,
+                    0.023957681617605732
+                ],
+                [
+                    0.023454241350092105,
+                    0.025354627691488368,
+                    0.025262784842525983
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.006858867474735893,
+            "scoreError" : 0.0012849155741804584,
+            "scoreConfidence" : [
+                0.005573951900555435,
+                0.008143783048916352
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.005975732059518888,
+                "50.0" : 0.0069947866416713925,
+                "90.0" : 0.007223680081566394,
+                "95.0" : 0.007223680081566394,
+                "99.0" : 0.007223680081566394,
+                "99.9" : 0.007223680081566394,
+                "99.99" : 0.007223680081566394,
+                "99.999" : 0.007223680081566394,
+                "99.9999" : 0.007223680081566394,
+                "100.0" : 0.007223680081566394
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.005975732059518888,
+                    0.006915239277057714,
+                    0.006813587151828886
+                ],
+                [
+                    0.007223680081566394,
+                    0.007150632272158405,
+                    0.007074334006285072
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.19354569111866093,
+            "scoreError" : 0.011163168783530467,
+            "scoreConfidence" : [
+                0.18238252233513047,
+                0.2047088599021914
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.1861839635087498,
+                "50.0" : 0.194637293322041,
+                "90.0" : 0.1966643579559481,
+                "95.0" : 0.1966643579559481,
+                "99.0" : 0.1966643579559481,
+                "99.9" : 0.1966643579559481,
+                "99.99" : 0.1966643579559481,
+                "99.999" : 0.1966643579559481,
+                "99.9999" : 0.1966643579559481,
+                "100.0" : 0.1966643579559481
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.19255023022321,
+                    0.19349550671789262,
+                    0.1861839635087498
+                ],
+                [
+                    0.19660100837997566,
+                    0.1966643579559481,
+                    0.19577907992618937
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.012129570261536307,
+            "scoreError" : 0.0014619148761692306,
+            "scoreConfidence" : [
+                0.010667655385367077,
+                0.013591485137705538
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.011260014729629774,
+                "50.0" : 0.012167762500260557,
+                "90.0" : 0.012747980245627476,
+                "95.0" : 0.012747980245627476,
+                "99.0" : 0.012747980245627476,
+                "99.9" : 0.012747980245627476,
+                "99.99" : 0.012747980245627476,
+                "99.999" : 0.012747980245627476,
+                "99.9999" : 0.012747980245627476,
+                "100.0" : 0.012747980245627476
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.012340180232158006,
+                    0.012747980245627476,
+                    0.01248410114471758
+                ],
+                [
+                    0.0119498004487219,
+                    0.011995344768363107,
+                    0.011260014729629774
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.0034772990919441304,
+            "scoreError" : 1.9447119748216117E-4,
+            "scoreConfidence" : [
+                0.003282827894461969,
+                0.0036717702894262915
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.003351435481569503,
+                "50.0" : 0.003488383904566894,
+                "90.0" : 0.003560490783077523,
+                "95.0" : 0.003560490783077523,
+                "99.0" : 0.003560490783077523,
+                "99.9" : 0.003560490783077523,
+                "99.99" : 0.003560490783077523,
+                "99.999" : 0.003560490783077523,
+                "99.9999" : 0.003560490783077523,
+                "100.0" : 0.003560490783077523
+            },
+            "scoreUnit" : "ops/us",
+            "rawData" : [
+                [
+                    0.0035070795232530665,
+                    0.0034826344590286147,
+                    0.003468020954630901
+                ],
+                [
+                    0.003560490783077523,
+                    0.003351435481569503,
+                    0.0034941333501051735
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.28116059843653307,
+            "scoreError" : 0.029099956375845313,
+            "scoreConfidence" : [
+                0.25206064206068773,
+                0.3102605548123784
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.270554184274884,
+                "50.0" : 0.28033691527674726,
+                "90.0" : 0.29323979113324516,
+                "95.0" : 0.29323979113324516,
+                "99.0" : 0.29323979113324516,
+                "99.9" : 0.29323979113324516,
+                "99.99" : 0.29323979113324516,
+                "99.999" : 0.29323979113324516,
+                "99.9999" : 0.29323979113324516,
+                "100.0" : 0.29323979113324516
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.27070811327088073,
+                    0.27502205895692605,
+                    0.270554184274884
+                ],
+                [
+                    0.2917876713866941,
+                    0.29323979113324516,
+                    0.28565177159656846
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 3.911473137443163,
+            "scoreError" : 0.2298927114930366,
+            "scoreConfidence" : [
+                3.6815804259501266,
+                4.1413658489362
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.844109738483759,
+                "50.0" : 3.870556325980435,
+                "90.0" : 4.040914081800714,
+                "95.0" : 4.040914081800714,
+                "99.0" : 4.040914081800714,
+                "99.9" : 4.040914081800714,
+                "99.99" : 4.040914081800714,
+                "99.999" : 4.040914081800714,
+                "99.9999" : 4.040914081800714,
+                "100.0" : 4.040914081800714
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    3.9875034831970573,
+                    3.844109738483759,
+                    3.855198869216578
+                ],
+                [
+                    4.040914081800714,
+                    3.8734409297319896,
+                    3.8676717222288803
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 12.557557453321905,
+            "scoreError" : 0.515909375908117,
+            "scoreConfidence" : [
+                12.041648077413788,
+                13.073466829230023
+            ],
+            "scorePercentiles" : {
+                "0.0" : 12.25802422268213,
+                "50.0" : 12.584695757108477,
+                "90.0" : 12.763218581395645,
+                "95.0" : 12.763218581395645,
+                "99.0" : 12.763218581395645,
+                "99.9" : 12.763218581395645,
+                "99.99" : 12.763218581395645,
+                "99.999" : 12.763218581395645,
+                "99.9999" : 12.763218581395645,
+                "100.0" : 12.763218581395645
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    12.522351807590756,
+                    12.693959059509474,
+                    12.25802422268213
+                ],
+                [
+                    12.763218581395645,
+                    12.460751342127224,
+                    12.6470397066262
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.7034384208521742,
+            "scoreError" : 0.02970369386654011,
+            "scoreConfidence" : [
+                0.6737347269856341,
+                0.7331421147187144
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.6939913082559085,
+                "50.0" : 0.7003857280558775,
+                "90.0" : 0.7215825799398822,
+                "95.0" : 0.7215825799398822,
+                "99.0" : 0.7215825799398822,
+                "99.9" : 0.7215825799398822,
+                "99.99" : 0.7215825799398822,
+                "99.999" : 0.7215825799398822,
+                "99.9999" : 0.7215825799398822,
+                "100.0" : 0.7215825799398822
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.7097824182978262,
+                    0.7017695170100308,
+                    0.6990019391017243
+                ],
+                [
+                    0.6945027625076736,
+                    0.6939913082559085,
+                    0.7215825799398822
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 8.4144155192146,
+            "scoreError" : 1.1480554944471775,
+            "scoreConfidence" : [
+                7.2663600247674225,
+                9.562471013661778
+            ],
+            "scorePercentiles" : {
+                "0.0" : 8.003585615973016,
+                "50.0" : 8.350845466266634,
+                "90.0" : 9.067969755761455,
+                "95.0" : 9.067969755761455,
+                "99.0" : 9.067969755761455,
+                "99.9" : 9.067969755761455,
+                "99.99" : 9.067969755761455,
+                "99.999" : 9.067969755761455,
+                "99.9999" : 9.067969755761455,
+                "100.0" : 9.067969755761455
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    8.003585615973016,
+                    8.039555762559424,
+                    8.23610047984724
+                ],
+                [
+                    8.465590452686028,
+                    9.067969755761455,
+                    8.673691048460439
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 26.512327524501515,
+            "scoreError" : 2.4349661198078567,
+            "scoreConfidence" : [
+                24.077361404693658,
+                28.947293644309372
+            ],
+            "scorePercentiles" : {
+                "0.0" : 25.76710746353135,
+                "50.0" : 26.187095236494613,
+                "90.0" : 27.760366850461335,
+                "95.0" : 27.760366850461335,
+                "99.0" : 27.760366850461335,
+                "99.9" : 27.760366850461335,
+                "99.99" : 27.760366850461335,
+                "99.999" : 27.760366850461335,
+                "99.9999" : 27.760366850461335,
+                "100.0" : 27.760366850461335
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    25.83744933522654,
+                    26.536741137762682,
+                    27.760366850461335
+                ],
+                [
+                    27.357543173672205,
+                    25.814757186354957,
+                    25.76710746353135
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 1.4419356428481034,
+            "scoreError" : 0.1280050517406399,
+            "scoreConfidence" : [
+                1.3139305911074635,
+                1.5699406945887433
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.4003997632483667,
+                "50.0" : 1.4259564615405105,
+                "90.0" : 1.5273315856613585,
+                "95.0" : 1.5273315856613585,
+                "99.0" : 1.5273315856613585,
+                "99.9" : 1.5273315856613585,
+                "99.99" : 1.5273315856613585,
+                "99.999" : 1.5273315856613585,
+                "99.9999" : 1.5273315856613585,
+                "100.0" : 1.5273315856613585
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    1.455832830350585,
+                    1.421985018034374,
+                    1.4161367547472896
+                ],
+                [
+                    1.5273315856613585,
+                    1.4003997632483667,
+                    1.4299279050466467
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 17.181018641948512,
+            "scoreError" : 2.3388946197470273,
+            "scoreConfidence" : [
+                14.842124022201485,
+                19.51991326169554
+            ],
+            "scorePercentiles" : {
+                "0.0" : 16.472591165134894,
+                "50.0" : 16.738819720865592,
+                "90.0" : 18.26026562557011,
+                "95.0" : 18.26026562557011,
+                "99.0" : 18.26026562557011,
+                "99.9" : 18.26026562557011,
+                "99.99" : 18.26026562557011,
+                "99.999" : 18.26026562557011,
+                "99.9999" : 18.26026562557011,
+                "100.0" : 18.26026562557011
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    16.678176606842307,
+                    16.472591165134894,
+                    18.26026562557011
+                ],
+                [
+                    18.238252561718266,
+                    16.799462834888875,
+                    16.637363057536614
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.bondPrice",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 53.609614475749545,
+            "scoreError" : 3.264642313739809,
+            "scoreConfidence" : [
+                50.34497216200974,
+                56.87425678948935
+            ],
+            "scorePercentiles" : {
+                "0.0" : 52.38022380255177,
+                "50.0" : 53.54670862740576,
+                "90.0" : 55.70342389488921,
+                "95.0" : 55.70342389488921,
+                "99.0" : 55.70342389488921,
+                "99.9" : 55.70342389488921,
+                "99.99" : 55.70342389488921,
+                "99.999" : 55.70342389488921,
+                "99.9999" : 55.70342389488921,
+                "100.0" : 55.70342389488921
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    53.76924689566199,
+                    52.711375006582756,
+                    55.70342389488921
+                ],
+                [
+                    52.38022380255177,
+                    53.690186288720675,
+                    53.40323096609085
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 1.4497932696141722,
+            "scoreError" : 0.16521254140753752,
+            "scoreConfidence" : [
+                1.2845807282066346,
+                1.6150058110217098
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.4043588621075762,
+                "50.0" : 1.4291530512975332,
+                "90.0" : 1.5620194703064552,
+                "95.0" : 1.5620194703064552,
+                "99.0" : 1.5620194703064552,
+                "99.9" : 1.5620194703064552,
+                "99.99" : 1.5620194703064552,
+                "99.999" : 1.5620194703064552,
+                "99.9999" : 1.5620194703064552,
+                "100.0" : 1.5620194703064552
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    1.4387060509741851,
+                    1.5620194703064552,
+                    1.411184889445281
+                ],
+                [
+                    1.4043588621075762,
+                    1.4196000516208815,
+                    1.4628902932306536
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 10.008604688377133,
+            "scoreError" : 0.9585918637010107,
+            "scoreConfidence" : [
+                9.050012824676122,
+                10.967196552078144
+            ],
+            "scorePercentiles" : {
+                "0.0" : 9.619071605033211,
+                "50.0" : 9.972651910531722,
+                "90.0" : 10.56061075436473,
+                "95.0" : 10.56061075436473,
+                "99.0" : 10.56061075436473,
+                "99.9" : 10.56061075436473,
+                "99.99" : 10.56061075436473,
+                "99.999" : 10.56061075436473,
+                "99.9999" : 10.56061075436473,
+                "100.0" : 10.56061075436473
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    10.191441202835955,
+                    9.880259622223978,
+                    9.735200746965452
+                ],
+                [
+                    9.619071605033211,
+                    10.065044198839466,
+                    10.56061075436473
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 30.770075278286885,
+            "scoreError" : 3.8383130753736494,
+            "scoreConfidence" : [
+                26.931762202913237,
+                34.60838835366054
+            ],
+            "scorePercentiles" : {
+                "0.0" : 29.273948792977322,
+                "50.0" : 30.50070840279536,
+                "90.0" : 33.30808111077815,
+                "95.0" : 33.30808111077815,
+                "99.0" : 33.30808111077815,
+                "99.9" : 33.30808111077815,
+                "99.99" : 33.30808111077815,
+                "99.999" : 33.30808111077815,
+                "99.9999" : 33.30808111077815,
+                "100.0" : 33.30808111077815
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    30.118997019957256,
+                    33.30808111077815,
+                    30.280466031169617
+                ],
+                [
+                    30.7209507744211,
+                    30.918007940417887,
+                    29.273948792977322
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 2.6746641259397737,
+            "scoreError" : 0.23918384864278536,
+            "scoreConfidence" : [
+                2.435480277296988,
+                2.913847974582559
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2.580051680519487,
+                "50.0" : 2.6573366291927885,
+                "90.0" : 2.7949154434336108,
+                "95.0" : 2.7949154434336108,
+                "99.0" : 2.7949154434336108,
+                "99.9" : 2.7949154434336108,
+                "99.99" : 2.7949154434336108,
+                "99.999" : 2.7949154434336108,
+                "99.9999" : 2.7949154434336108,
+                "100.0" : 2.7949154434336108
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    2.7949154434336108,
+                    2.6049153689911986,
+                    2.682784979823844
+                ],
+                [
+                    2.580051680519487,
+                    2.7534290043087686,
+                    2.6318882785617324
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 19.819333592267487,
+            "scoreError" : 0.9929163652891253,
+            "scoreConfidence" : [
+                18.82641722697836,
+                20.812249957556613
+            ],
+            "scorePercentiles" : {
+                "0.0" : 19.284206677571444,
+                "50.0" : 19.921134661795897,
+                "90.0" : 20.159459404982666,
+                "95.0" : 20.159459404982666,
+                "99.0" : 20.159459404982666,
+                "99.9" : 20.159459404982666,
+                "99.99" : 20.159459404982666,
+                "99.999" : 20.159459404982666,
+                "99.9999" : 20.159459404982666,
+                "100.0" : 20.159459404982666
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    19.284206677571444,
+                    19.826888708367182,
+                    20.159459404982666
+                ],
+                [
+                    20.120238645266266,
+                    20.015380615224608,
+                    19.50982750219277
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 61.52376495626273,
+            "scoreError" : 8.574872156298596,
+            "scoreConfidence" : [
+                52.948892799964135,
+                70.09863711256133
+            ],
+            "scorePercentiles" : {
+                "0.0" : 58.65572532490341,
+                "50.0" : 60.08928678216832,
+                "90.0" : 65.97256736280387,
+                "95.0" : 65.97256736280387,
+                "99.0" : 65.97256736280387,
+                "99.9" : 65.97256736280387,
+                "99.99" : 65.97256736280387,
+                "99.999" : 65.97256736280387,
+                "99.9999" : 65.97256736280387,
+                "100.0" : 65.97256736280387
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    58.65572532490341,
+                    59.941392534004436,
+                    60.23718103033221
+                ],
+                [
+                    64.7895783405661,
+                    59.54614514496636,
+                    65.97256736280387
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 4.577847779119934,
+            "scoreError" : 0.45579901068958284,
+            "scoreConfidence" : [
+                4.122048768430352,
+                5.0336467898095165
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4.3693551834388185,
+                "50.0" : 4.553479313913888,
+                "90.0" : 4.8369504186941,
+                "95.0" : 4.8369504186941,
+                "99.0" : 4.8369504186941,
+                "99.9" : 4.8369504186941,
+                "99.99" : 4.8369504186941,
+                "99.999" : 4.8369504186941,
+                "99.9999" : 4.8369504186941,
+                "100.0" : 4.8369504186941
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    4.555626886670036,
+                    4.551331741157739,
+                    4.8369504186941
+                ],
+                [
+                    4.677653623452549,
+                    4.3693551834388185,
+                    4.476168821306364
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 39.22183884991162,
+            "scoreError" : 4.267401071905295,
+            "scoreConfidence" : [
+                34.95443777800632,
+                43.48923992181692
+            ],
+            "scorePercentiles" : {
+                "0.0" : 37.50885274165136,
+                "50.0" : 38.74638707508957,
+                "90.0" : 41.22225284897355,
+                "95.0" : 41.22225284897355,
+                "99.0" : 41.22225284897355,
+                "99.9" : 41.22225284897355,
+                "99.99" : 41.22225284897355,
+                "99.999" : 41.22225284897355,
+                "99.9999" : 41.22225284897355,
+                "100.0" : 41.22225284897355
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    40.91645000408797,
+                    37.50885274165136,
+                    38.38841596686989
+                ],
+                [
+                    38.19070335457772,
+                    39.10435818330925,
+                    41.22225284897355
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.completeValuation",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 121.39229999461587,
+            "scoreError" : 13.51785187188125,
+            "scoreConfidence" : [
+                107.87444812273462,
+                134.91015186649713
+            ],
+            "scorePercentiles" : {
+                "0.0" : 116.98635354597499,
+                "50.0" : 119.75724416755341,
+                "90.0" : 130.4621318738598,
+                "95.0" : 130.4621318738598,
+                "99.0" : 130.4621318738598,
+                "99.9" : 130.4621318738598,
+                "99.99" : 130.4621318738598,
+                "99.999" : 130.4621318738598,
+                "99.9999" : 130.4621318738598,
+                "100.0" : 130.4621318738598
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    130.4621318738598,
+                    118.78134788799241,
+                    119.09727640342531
+                ],
+                [
+                    120.4172119316815,
+                    116.98635354597499,
+                    122.6094783247612
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.3152887513939778,
+            "scoreError" : 0.02381599143687452,
+            "scoreConfidence" : [
+                0.29147275995710326,
+                0.3391047428308523
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3028718605633611,
+                "50.0" : 0.3161095173914962,
+                "90.0" : 0.32616837869859505,
+                "95.0" : 0.32616837869859505,
+                "99.0" : 0.32616837869859505,
+                "99.9" : 0.32616837869859505,
+                "99.99" : 0.32616837869859505,
+                "99.999" : 0.32616837869859505,
+                "99.9999" : 0.32616837869859505,
+                "100.0" : 0.32616837869859505
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.3092485324105543,
+                    0.31336691591450355,
+                    0.32616837869859505
+                ],
+                [
+                    0.3212247019083639,
+                    0.3188521188684888,
+                    0.3028718605633611
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.3257140963337343,
+            "scoreError" : 0.0342259475277719,
+            "scoreConfidence" : [
+                0.2914881488059624,
+                0.35994004386150624
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3102464611247164,
+                "50.0" : 0.32763451168968294,
+                "90.0" : 0.3422336308418747,
+                "95.0" : 0.3422336308418747,
+                "99.0" : 0.3422336308418747,
+                "99.9" : 0.3422336308418747,
+                "99.99" : 0.3422336308418747,
+                "99.999" : 0.3422336308418747,
+                "99.9999" : 0.3422336308418747,
+                "100.0" : 0.3422336308418747
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.3422336308418747,
+                    0.32888078382771835,
+                    0.33352084097811935
+                ],
+                [
+                    0.31301462167832933,
+                    0.3102464611247164,
+                    0.3263882395516476
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.33080823251575764,
+            "scoreError" : 0.04483945916836579,
+            "scoreConfidence" : [
+                0.28596877334739185,
+                0.37564769168412343
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3110914048279772,
+                "50.0" : 0.3294028170526227,
+                "90.0" : 0.35424620007538793,
+                "95.0" : 0.35424620007538793,
+                "99.0" : 0.35424620007538793,
+                "99.9" : 0.35424620007538793,
+                "99.99" : 0.35424620007538793,
+                "99.999" : 0.35424620007538793,
+                "99.9999" : 0.35424620007538793,
+                "100.0" : 0.35424620007538793
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.3431934070958585,
+                    0.32763854089216593,
+                    0.33116709321307947
+                ],
+                [
+                    0.31751274899007687,
+                    0.35424620007538793,
+                    0.3110914048279772
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.32260963738357645,
+            "scoreError" : 0.04034340802174437,
+            "scoreConfidence" : [
+                0.2822662293618321,
+                0.3629530454053208
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3085508591372554,
+                "50.0" : 0.32241129811905767,
+                "90.0" : 0.34853289576463703,
+                "95.0" : 0.34853289576463703,
+                "99.0" : 0.34853289576463703,
+                "99.9" : 0.34853289576463703,
+                "99.99" : 0.34853289576463703,
+                "99.999" : 0.34853289576463703,
+                "99.9999" : 0.34853289576463703,
+                "100.0" : 0.34853289576463703
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.3085508591372554,
+                    0.34853289576463703,
+                    0.3098518016563617
+                ],
+                [
+                    0.3230184055336004,
+                    0.32389967150508925,
+                    0.321804190704515
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 0.32511383745466643,
+            "scoreError" : 0.03554765168863554,
+            "scoreConfidence" : [
+                0.2895661857660309,
+                0.360661489143302
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3077297067536738,
+                "50.0" : 0.3258194062614142,
+                "90.0" : 0.34180187365826753,
+                "95.0" : 0.34180187365826753,
+                "99.0" : 0.34180187365826753,
+                "99.9" : 0.34180187365826753,
+                "99.99" : 0.34180187365826753,
+                "99.999" : 0.34180187365826753,
+                "99.9999" : 0.34180187365826753,
+                "100.0" : 0.34180187365826753
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.32807381545480335,
+                    0.34180187365826753,
+                    0.32356499706802505
+                ],
+                [
+                    0.3144759752971057,
+                    0.3077297067536738,
+                    0.3350366564961233
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.3137890346612679,
+            "scoreError" : 0.03614650262718311,
+            "scoreConfidence" : [
+                0.2776425320340848,
+                0.349935537288451
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.2993070762503037,
+                "50.0" : 0.3140916181865411,
+                "90.0" : 0.3283506379058394,
+                "95.0" : 0.3283506379058394,
+                "99.0" : 0.3283506379058394,
+                "99.9" : 0.3283506379058394,
+                "99.99" : 0.3283506379058394,
+                "99.999" : 0.3283506379058394,
+                "99.9999" : 0.3283506379058394,
+                "100.0" : 0.3283506379058394
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.31681773378140654,
+                    0.3113655025916756,
+                    0.3274776070699047
+                ],
+                [
+                    0.2994156503684776,
+                    0.2993070762503037,
+                    0.3283506379058394
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 0.33382181198424304,
+            "scoreError" : 0.06084941363964842,
+            "scoreConfidence" : [
+                0.27297239834459464,
+                0.39467122562389145
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3064354187774168,
+                "50.0" : 0.33420191358795537,
+                "90.0" : 0.36656691914152933,
+                "95.0" : 0.36656691914152933,
+                "99.0" : 0.36656691914152933,
+                "99.9" : 0.36656691914152933,
+                "99.99" : 0.36656691914152933,
+                "99.999" : 0.36656691914152933,
+                "99.9999" : 0.36656691914152933,
+                "100.0" : 0.36656691914152933
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.3157826496712198,
+                    0.3457420571393813,
+                    0.3064354187774168
+                ],
+                [
+                    0.3285322776102148,
+                    0.339871549565696,
+                    0.36656691914152933
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 8.263455103031118,
+            "scoreError" : 54.31849583401674,
+            "scoreConfidence" : [
+                -46.05504073098562,
+                62.58195093704786
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.32097107404897274,
+                "50.0" : 0.34795842862168336,
+                "90.0" : 47.80321816276678,
+                "95.0" : 47.80321816276678,
+                "99.0" : 47.80321816276678,
+                "99.9" : 47.80321816276678,
+                "99.99" : 47.80321816276678,
+                "99.999" : 47.80321816276678,
+                "99.9999" : 47.80321816276678,
+                "100.0" : 47.80321816276678
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.32097107404897274,
+                    0.32227095923086063,
+                    47.80321816276678
+                ],
+                [
+                    0.33343376250940693,
+                    0.36248309473395984,
+                    0.4383535648967313
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.demand",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 0.36222055452776497,
+            "scoreError" : 0.17181692268240512,
+            "scoreConfidence" : [
+                0.19040363184535986,
+                0.5340374772101701
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.3167370520172317,
+                "50.0" : 0.32722479641631264,
+                "90.0" : 0.4466903399204407,
+                "95.0" : 0.4466903399204407,
+                "99.0" : 0.4466903399204407,
+                "99.9" : 0.4466903399204407,
+                "99.99" : 0.4466903399204407,
+                "99.999" : 0.4466903399204407,
+                "99.9999" : 0.4466903399204407,
+                "100.0" : 0.4466903399204407
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    0.4466903399204407,
+                    0.4352848731529557,
+                    0.324948266820792
+                ],
+                [
+                    0.3295013260118333,
+                    0.3167370520172317,
+                    0.3201614692433362
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 1.4412615792181809,
+            "scoreError" : 0.10343673803794559,
+            "scoreConfidence" : [
+                1.3378248411802354,
+                1.5446983172561264
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1.37672574710272,
+                "50.0" : 1.4497262043585355,
+                "90.0" : 1.4825480137137572,
+                "95.0" : 1.4825480137137572,
+                "99.0" : 1.4825480137137572,
+                "99.9" : 1.4825480137137572,
+                "99.99" : 1.4825480137137572,
+                "99.999" : 1.4825480137137572,
+                "99.9999" : 1.4825480137137572,
+                "100.0" : 1.4825480137137572
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    1.4825480137137572,
+                    1.4536873259204695,
+                    1.4457650827966018
+                ],
+                [
+                    1.37672574710272,
+                    1.4636438662852376,
+                    1.4251994394903007
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 19.934892600755703,
+            "scoreError" : 2.539150745595479,
+            "scoreConfidence" : [
+                17.395741855160225,
+                22.47404334635118
+            ],
+            "scorePercentiles" : {
+                "0.0" : 19.31753904967853,
+                "50.0" : 19.594200064924838,
+                "90.0" : 21.674881444750007,
+                "95.0" : 21.674881444750007,
+                "99.0" : 21.674881444750007,
+                "99.9" : 21.674881444750007,
+                "99.99" : 21.674881444750007,
+                "99.999" : 21.674881444750007,
+                "99.9999" : 21.674881444750007,
+                "100.0" : 21.674881444750007
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    19.31753904967853,
+                    19.75996449704142,
+                    21.674881444750007
+                ],
+                [
+                    20.105665648364017,
+                    19.428435632808256,
+                    19.322869331891976
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 56.023552371887284,
+            "scoreError" : 4.371599803746504,
+            "scoreConfidence" : [
+                51.65195256814078,
+                60.39515217563379
+            ],
+            "scorePercentiles" : {
+                "0.0" : 54.23368694522624,
+                "50.0" : 55.83183187926224,
+                "90.0" : 58.799318609022556,
+                "95.0" : 58.799318609022556,
+                "99.0" : 58.799318609022556,
+                "99.9" : 58.799318609022556,
+                "99.99" : 58.799318609022556,
+                "99.999" : 58.799318609022556,
+                "99.9999" : 58.799318609022556,
+                "100.0" : 58.799318609022556
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    58.799318609022556,
+                    56.22184708724229,
+                    56.307123565158676
+                ],
+                [
+                    55.13752135339175,
+                    54.23368694522624,
+                    55.44181667128219
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 3.737133686321519,
+            "scoreError" : 0.2796081354419541,
+            "scoreConfidence" : [
+                3.457525550879565,
+                4.016741821763473
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3.623270371939276,
+                "50.0" : 3.723852107860517,
+                "90.0" : 3.8939162950684443,
+                "95.0" : 3.8939162950684443,
+                "99.0" : 3.8939162950684443,
+                "99.9" : 3.8939162950684443,
+                "99.99" : 3.8939162950684443,
+                "99.999" : 3.8939162950684443,
+                "99.9999" : 3.8939162950684443,
+                "100.0" : 3.8939162950684443
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    3.623270371939276,
+                    3.744788864150873,
+                    3.802448725302862
+                ],
+                [
+                    3.8939162950684443,
+                    3.7029153515701605,
+                    3.6554625098975038
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 40.12177753587296,
+            "scoreError" : 4.5362149921731,
+            "scoreConfidence" : [
+                35.58556254369986,
+                44.65799252804606
+            ],
+            "scorePercentiles" : {
+                "0.0" : 38.65586667696586,
+                "50.0" : 39.356397459066066,
+                "90.0" : 42.80734368981898,
+                "95.0" : 42.80734368981898,
+                "99.0" : 42.80734368981898,
+                "99.9" : 42.80734368981898,
+                "99.99" : 42.80734368981898,
+                "99.999" : 42.80734368981898,
+                "99.9999" : 42.80734368981898,
+                "100.0" : 42.80734368981898
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    39.16168988728867,
+                    39.43890267438655,
+                    42.80734368981898
+                ],
+                [
+                    41.39297004303211,
+                    38.65586667696586,
+                    39.273892243745586
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "SEMI_ANNUAL",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 140.85165538976017,
+            "scoreError" : 6.280411538179589,
+            "scoreConfidence" : [
+                134.5712438515806,
+                147.13206692793975
+            ],
+            "scorePercentiles" : {
+                "0.0" : 137.6312508600523,
+                "50.0" : 141.5354787832283,
+                "90.0" : 143.09311428571428,
+                "95.0" : 143.09311428571428,
+                "99.0" : 143.09311428571428,
+                "99.9" : 143.09311428571428,
+                "99.99" : 143.09311428571428,
+                "99.999" : 143.09311428571428,
+                "99.9999" : 143.09311428571428,
+                "100.0" : 143.09311428571428
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    138.7309675630718,
+                    137.6312508600523,
+                    142.5836420632659
+                ],
+                [
+                    140.74402082160947,
+                    143.09311428571428,
+                    142.3269367448472
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "SHORT"
+        },
+        "primaryMetric" : {
+            "score" : 5.1490406944725065,
+            "scoreError" : 0.27176258507049916,
+            "scoreConfidence" : [
+                4.877278109402007,
+                5.420803279543006
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5.036828598170345,
+                "50.0" : 5.119948870704233,
+                "90.0" : 5.287604461971355,
+                "95.0" : 5.287604461971355,
+                "99.0" : 5.287604461971355,
+                "99.9" : 5.287604461971355,
+                "99.99" : 5.287604461971355,
+                "99.999" : 5.287604461971355,
+                "99.9999" : 5.287604461971355,
+                "100.0" : 5.287604461971355
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    5.112775082971662,
+                    5.08474728691623,
+                    5.287604461971355
+                ],
+                [
+                    5.036828598170345,
+                    5.24516607836864,
+                    5.127122658436805
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "MEDIUM"
+        },
+        "primaryMetric" : {
+            "score" : 83.00090646366223,
+            "scoreError" : 7.085256755498167,
+            "scoreConfidence" : [
+                75.91564970816407,
+                90.0861632191604
+            ],
+            "scorePercentiles" : {
+                "0.0" : 81.14585223590409,
+                "50.0" : 82.19095506175347,
+                "90.0" : 87.7839159001314,
+                "95.0" : 87.7839159001314,
+                "99.0" : 87.7839159001314,
+                "99.9" : 87.7839159001314,
+                "99.99" : 87.7839159001314,
+                "99.999" : 87.7839159001314,
+                "99.9999" : 87.7839159001314,
+                "100.0" : 87.7839159001314
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    81.21142671644213,
+                    81.14585223590409,
+                    82.84512205213075
+                ],
+                [
+                    81.5367880713762,
+                    87.7839159001314,
+                    83.48233380598883
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.yubi.bondengine.benchmark.BondPricingBenchmark.ytm",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 2,
+        "jvm" : "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.2.10-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "25.0.2",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "25.0.2+10-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "frequencyName" : "QUARTERLY",
+            "maturityScenario" : "LONG"
+        },
+        "primaryMetric" : {
+            "score" : 287.70236007460136,
+            "scoreError" : 17.687284172025326,
+            "scoreConfidence" : [
+                270.01507590257603,
+                305.3896442466267
+            ],
+            "scorePercentiles" : {
+                "0.0" : 280.7557767807067,
+                "50.0" : 288.27201821086686,
+                "90.0" : 296.2178159218704,
+                "95.0" : 296.2178159218704,
+                "99.0" : 296.2178159218704,
+                "99.9" : 296.2178159218704,
+                "99.99" : 296.2178159218704,
+                "99.999" : 296.2178159218704,
+                "99.9999" : 296.2178159218704,
+                "100.0" : 296.2178159218704
+            },
+            "scoreUnit" : "us/op",
+            "rawData" : [
+                [
+                    281.02169148637256,
+                    291.1952906976744,
+                    291.6748398369249
+                ],
+                [
+                    280.7557767807067,
+                    296.2178159218704,
+                    285.3487457240593
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
