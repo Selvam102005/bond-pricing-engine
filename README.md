@@ -23,11 +23,22 @@ day-count conventions are:
   each year.
 - `THIRTY_360`: US 30/360 (NASD) month-end rules.
 
+Bond schedules support issue-to-maturity terms up to 300 years. At quarterly
+frequency, this allows up to approximately 1,200 scheduled cash flows; longer
+terms are rejected with HTTP 400.
+Face value is limited to 10,000 significant digits and a decimal magnitude
+exponent from -10,000 through 10,000. The limit is checked before coupon
+amount arithmetic.
+
 `BondPricingEngine` generates scheduled coupon cash flows, handles an irregular
 final coupon period, preserves end-of-month schedules, and includes principal
 in the maturity cash flow. It calculates dirty price, clean price, and accrued
-interest. Its YTM solver uses safeguarded Newton-Raphson iterations with a
-bisection fallback.
+interest. Yield is nominal annual yield compounded at the bond's coupon
+frequency: each future cash flow is discounted by `(1 + yield / m)^(m * t)`,
+where `m` is the number of coupon payments per year and `t` is its settlement-to-
+payment year fraction under the selected day-count convention. The YTM solver
+uses the same convention and its matching analytical derivative, with
+safeguarded Newton-Raphson iterations and a bisection fallback.
 
 `DemandCalculator` uses the constant-elasticity model:
 
@@ -79,6 +90,7 @@ All requests use `Content-Type: application/json` and are rooted at
 ### `POST /api/v1/bonds/price?yield=0.05`
 
 Prices the request bond and returns a JSON number containing dirty price.
+The nominal annual `yield` is compounded at the bond's `frequency`.
 
 ```powershell
 # Save the bond JSON above as bond.json first.
@@ -92,6 +104,8 @@ finite and greater than `-1`.
 ### `POST /api/v1/bonds/ytm?targetPrice=101.210311`
 
 Solves for the YTM that reproduces the supplied dirty price.
+The returned nominal annual yield uses the bond's coupon frequency for
+compounding, matching the `/price` endpoint.
 
 ```powershell
 # Reuse bond.json from the previous example.
@@ -127,7 +141,10 @@ Response:
 ```
 
 All demand quantities and prices must be positive; elasticity must be
-non-negative.
+non-negative. Demand is evaluated in the logarithmic domain with `BigDecimal`;
+inputs are limited to 480 significant digits and decimal exponents from -10,000
+to 10,000. Estimated demand is returned to 12 decimal places, and values below
+that output resolution are rejected instead of silently becoming zero.
 
 ### `POST /api/v1/bonds/valuation-demand`
 
@@ -151,27 +168,61 @@ field.
 
 ## Build and run
 
-The Maven project target is Java 17 (`java.version` in `pom.xml`). Use a JDK
-17 installation for the supported build target. The inspected benchmark was
-run separately with OpenJDK/Temurin 25.0.2; that runtime is benchmark metadata,
-not the project target.
+The project targets Java 17 bytecode (`java.version` in `pom.xml`) and runs on
+Java 17. Compilation uses `proc=full` for JMH annotation processing, which
+requires JDK 21 or later; install JDK 21+ and Maven 3.10.2 or later to build.
+The sample runner requires PowerShell 7 and uses the `mvn` and `java` commands
+available on `PATH`.
+
+From the repository root, run the complete clean-build and sample-evaluation
+workflow with one command:
 
 ```powershell
-# From the project root
-cmd /c "mvn -Dmaven.repo.local=%CD%\.m2-repository test"
-cmd /c "mvn -Dmaven.repo.local=%CD%\.m2-repository spring-boot:run"
+.\scripts\run-sample.ps1
 ```
 
-The application listens on `http://localhost:8080`. Postman can send the same
-JSON requests, or the examples above can be run with PowerShell `curl.exe`.
+Windows PowerShell 7 can invoke the script directly as shown above. On Windows
+when script execution policy prevents direct invocation, run:
 
-`mvnw.cmd` and its Maven 3.10.2 configuration are included, but the wrapper
-script did not launch in the inspected PowerShell environment. The installed
-Maven 3.10.2 command above was verified successfully.
+```powershell
+pwsh -NoProfile -File .\scripts\run-sample.ps1
+```
+
+On other platforms with PowerShell 7, run the equivalent command from the
+repository root:
+
+```powershell
+pwsh -NoProfile -File ./scripts/run-sample.ps1
+```
+
+The script runs `mvn clean package` (including the full Maven test phase),
+launches the packaged Spring Boot JAR, posts `tests/sample_request.json` to
+`/api/v1/bonds/price?yield=0.06`, and verifies both a successful HTTP status
+and a finite, positive JSON numeric price. It stops the Java process it
+started after the check, including when a step fails. It measures the complete
+workflow and reports failure if build, startup, request, validation, and
+cleanup take more than 180 seconds. This timing assumes Maven dependencies are
+available locally or can be downloaded promptly; a cold cache or slow network
+can affect the elapsed time.
+
+The optional `-Port` parameter requests a specific port, for example:
+
+```powershell
+.\scripts\run-sample.ps1 -Port 18080
+```
+
+With no parameter, Spring Boot uses `server.port=0` and the operating system
+assigns an available port. If a requested port is already occupied, the script
+reports that and falls back to an OS-assigned port; it never stops another
+process. Other clients can continue to use the REST API on the configured
+port. A direct `mvn spring-boot:run` uses Spring Boot's default port unless
+configured separately.
 
 ### Docker
 
-The Docker image runs the application with Java 17 and exposes port 8080.
+The Docker image builds with Maven on Java 21 and runs the application with
+Java 17, exposing port 8080. The build stage uses `-DskipTests`, so the image
+build does not run the test suite.
 From the project root, build the image and start a test container:
 
 ```powershell
@@ -224,14 +275,27 @@ market variants such as ICMA, floating-rate bonds, amortizing bonds, callable
 bonds, sinking funds, live market data, persistence, or HTTP load testing.
 
 The demand result is only a model-driven estimate. The combined workflow uses
-clean price as its current price by explicit assumption. Prices and yields use
-`BigDecimal` for monetary accumulation, while fractional powers and parts of
-the YTM solver use `double`; results are rounded to the scales implemented by
-the services.
+clean price as its current price by explicit assumption. Direct six-decimal
+prices use outward-rounded decimal intervals for logarithm and exponential
+evaluation. Precision increases from 32 to at most 512 decimal digits until
+both interval endpoints round to the same `HALF_EVEN` value; unresolved results
+are rejected with a handled error. Exact decimal cases, including exact ties,
+are evaluated directly. Cash-flow amounts and computed PV contributions may
+span at most 10,000 decimal scale places before exact accumulation; wider spans
+are rejected before summation to avoid excessive allocation. A contribution
+outside `BigDecimal`'s representable exponent range is rejected. Yields must be
+finite and greater than `-1`; YTM expands its search bracket across the finite
+`double` yield range. YTM solving uses finite-precision iterative calculations.
+The yield's decimal numerical value is the shortest round-tripping decimal
+representation returned by `Double.toString`; the discount base is formed from
+that value and the coupon frequency with outward-rounded decimal division.
+Output amounts are limited to magnitude `10^10000` and 10,000 unscaled
+coefficient digits. Amounts outside either limit are rejected before rounding
+or scale expansion.
 
 ## Verification and benchmarks
 
-The existing test reports show 49 tests passing with no failures or errors.
+The verified Maven test run passed 86 tests with no failures or errors.
 JMH 1.37 was configured with two 1-second warm-ups, three 1-second
 measurements, two forks, and one thread. The JSON contains average-time and
 throughput records for all four operations across nine scenarios. Representative
@@ -241,4 +305,6 @@ annual medium `bondPrice`, 12.558 µs/op for annual long `bondPrice`, 56.024
 `completeValuation`, and 287.702 µs/op for quarterly long `ytm`. The quarterly
 medium `demand` result is high variance (8.263 ± 54.318 µs/op) and should not
 be treated as a stable baseline. These are service-level microbenchmarks, not
-HTTP throughput or production-load measurements.
+HTTP throughput or production-load measurements. The checked-in JSON does not
+record its source revision, so these results cannot be tied to a specific
+commit from the available artifact.

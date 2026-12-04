@@ -84,7 +84,7 @@ public class BondPricingBenchmark {
                 frequency,
                 DayCountConvention.ACT_365);
         cashFlows = pricingEngine.generateCashFlows(bond);
-        targetDirtyPrice = pricingEngine.calculateDirtyPrice(cashFlows, MARKET_YIELD).doubleValue();
+        targetDirtyPrice = pricingEngine.calculateDirtyPrice(cashFlows, MARKET_YIELD, frequency).doubleValue();
         demandInput = new DemandInput(
                 new BigDecimal("100000"),
                 new BigDecimal("100"),
@@ -111,12 +111,12 @@ public class BondPricingBenchmark {
 
     @Benchmark
     public BigDecimal bondPrice() {
-        return pricingEngine.calculateDirtyPrice(cashFlows, MARKET_YIELD);
+        return pricingEngine.calculateDirtyPrice(cashFlows, MARKET_YIELD, bond.frequency());
     }
 
     @Benchmark
     public double ytm() {
-        return pricingEngine.calculateYTM(cashFlows, targetDirtyPrice);
+        return pricingEngine.calculateYTM(cashFlows, targetDirtyPrice, bond.frequency());
     }
 
     @Benchmark

@@ -5,6 +5,11 @@ production code. It measures the existing `BondPricingEngine`,
 `BondValuationDemandService`, and `DemandCalculator` implementations without
 changing their formulas or API contracts.
 
+The project targets Java 17 bytecode, but compiling requires JDK 21 or later
+because Maven configures `proc=full` for annotation processing. A clean
+annotation-processing compile, without running tests or benchmarks, is
+`mvn clean test-compile -DskipTests`.
+
 The benchmark parameters cover approximately 1-year, 10-year, and 30-year
 bonds, each with annual, semiannual, and quarterly coupons. The bond setup is
 performed once per JMH trial, so object creation and scenario construction are
@@ -14,7 +19,7 @@ warm-up iterations, three 1-second measurement iterations, and two forks.
 From the project root, run these PowerShell commands:
 
 ```powershell
-mvn -DskipTests test-compile dependency:build-classpath `
+mvn clean -DskipTests test-compile dependency:build-classpath `
   -Dmdep.includeScope=test -Dmdep.outputFile=target/jmh-classpath.txt
 $jmhClasspath = "target/test-classes;target/classes;" + (Get-Content target/jmh-classpath.txt -Raw)
 java -cp $jmhClasspath org.openjdk.jmh.Main `
@@ -30,3 +35,5 @@ and throughput for every operation/scenario combination. The benchmark
 uses ACT/365, a 5% coupon, a 5% market yield, and a face value of 1,000,000 as
 fixed measurement inputs; these are benchmark fixtures, not application-wide
 financial assumptions.
+The checked-in result JSON does not record the source commit, so its results
+cannot be attributed to a specific revision from the available artifact.

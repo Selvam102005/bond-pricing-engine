@@ -26,7 +26,8 @@ public class BondValuationDemandService {
 
     public ValuationDemandOutput calculate(ValuationDemandInput input) {
         List<CashFlow> flows = pricingEngine.generateCashFlows(input.bond());
-        BigDecimal dirtyPrice = pricingEngine.calculateDirtyPrice(flows, input.marketYield());
+        BigDecimal dirtyPrice = pricingEngine.calculateDirtyPrice(
+                flows, input.marketYield(), input.bond().frequency());
         BigDecimal cleanPrice = pricingEngine.calculateCleanPrice(input.bond(), input.marketYield());
         BigDecimal accruedInterest = pricingEngine.calculateAccruedInterest(input.bond());
 

@@ -43,7 +43,7 @@ public class BondPricingController {
             throw new IllegalArgumentException("Bond request body is required");
         }
         List<CashFlow> flows = engine.generateCashFlows(bond);
-        BigDecimal dirtyPrice = engine.calculateDirtyPrice(flows, yield);
+        BigDecimal dirtyPrice = engine.calculateDirtyPrice(flows, yield, bond.frequency());
         return ResponseEntity.ok(dirtyPrice);
     }
 
@@ -55,7 +55,7 @@ public class BondPricingController {
             throw new IllegalArgumentException("Bond request body is required");
         }
         List<CashFlow> flows = engine.generateCashFlows(bond);
-        double ytm = engine.calculateYTM(flows, targetPrice);
+        double ytm = engine.calculateYTM(flows, targetPrice, bond.frequency());
         return ResponseEntity.ok(ytm);
     }
 
@@ -68,7 +68,7 @@ public class BondPricingController {
         }
 
         List<CashFlow> flows = engine.generateCashFlows(bond);
-        BigDecimal dirtyPrice = engine.calculateDirtyPrice(flows, marketYield);
+        BigDecimal dirtyPrice = engine.calculateDirtyPrice(flows, marketYield, bond.frequency());
         BigDecimal cleanPrice = engine.calculateCleanPrice(bond, marketYield);
         BigDecimal accruedInterest = engine.calculateAccruedInterest(bond);
 

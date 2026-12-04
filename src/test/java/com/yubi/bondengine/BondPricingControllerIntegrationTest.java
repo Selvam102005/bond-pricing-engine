@@ -83,6 +83,71 @@ class BondPricingControllerIntegrationTest {
     }
 
     @Test
+    void rejectsHugeFaceValueBeforeCouponArithmetic() throws Exception {
+        String hugeFaceValueBond = VALID_BOND
+                .replace("\"faceValue\": 100", "\"faceValue\": 1E+1000000000")
+                .replace("\"couponRate\": 0.05", "\"couponRate\": 1");
+
+        mockMvc.perform(post("/api/v1/bonds/price")
+                        .param("yield", "0.05")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(hugeFaceValueBond))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.error").value(
+                        org.hamcrest.Matchers.containsString("faceValue exceeds the supported")));
+    }
+
+    @Test
+    void supportsActActBondAtMaximumCalendarYear() throws Exception {
+        String maximumYearBond = """
+                {
+                  "faceValue": 100,
+                  "couponRate": 0,
+                  "issueDate": "+999999999-01-01",
+                  "maturityDate": "+999999999-01-02",
+                  "settlementDate": "+999999999-01-01",
+                  "frequency": "ANNUAL",
+                  "dayCountConvention": "ACT_ACT"
+                }
+                """;
+
+        mockMvc.perform(post("/api/v1/bonds/price")
+                        .param("yield", "0")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(maximumYearBond))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$").value(100.0));
+    }
+
+    @Test
+    void rejectsCalendarYearBeyondLocalDateMaximumAsBadRequest() throws Exception {
+        String unsupportedYearBond = VALID_BOND.replace(
+                "\"maturityDate\": \"2024-01-01\"",
+                "\"maturityDate\": \"+1000000000-01-02\"");
+
+        mockMvc.perform(post("/api/v1/bonds/price")
+                        .param("yield", "0.05")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(unsupportedYearBond))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.error").isString());
+    }
+
+    @Test
+    void rejectsBondTermBeyondSupportedLimitWithBadRequest() throws Exception {
+        String distantBond = VALID_BOND.replace(
+                "\"maturityDate\": \"2024-01-01\"", "\"maturityDate\": \"2323-01-02\"");
+
+        mockMvc.perform(post("/api/v1/bonds/price")
+                        .param("yield", "0.05")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(distantBond))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.error").value(
+                        org.hamcrest.Matchers.containsString("supported maximum of 300 years")));
+    }
+
+    @Test
     void rejectsInvalidMarketYield() throws Exception {
         mockMvc.perform(post("/api/v1/bonds/valuation")
                         .param("marketYield", "-1")
@@ -268,6 +333,81 @@ class BondPricingControllerIntegrationTest {
                         .content(VALID_BOND))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$").value(100.0));
+    }
+
+    @Test
+    void priceAndYtmEndpointsUseCouponFrequencyForAllFrequencies() throws Exception {
+        for (String frequency : new String[] {"ANNUAL", "SEMI_ANNUAL", "QUARTERLY"}) {
+            String regularParBond = """
+                    {
+                      "faceValue": 100,
+                      "couponRate": 0.05,
+                      "issueDate": "2023-01-01",
+                      "maturityDate": "2028-01-01",
+                      "settlementDate": "2023-01-01",
+                      "frequency": "%s",
+                      "dayCountConvention": "THIRTY_360"
+                    }
+                    """.formatted(frequency);
+
+            mockMvc.perform(post("/api/v1/bonds/price")
+                            .param("yield", "0.05")
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content(regularParBond))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$").value(100.0));
+
+            mockMvc.perform(post("/api/v1/bonds/ytm")
+                            .param("targetPrice", "100")
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content(regularParBond))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$").value(0.05));
+
+            mockMvc.perform(post("/api/v1/bonds/valuation")
+                            .param("marketYield", "0.05")
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content(regularParBond))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.dirtyPrice").value(100.0));
+
+            String valuationDemand = """
+                    {
+                      "bond": {
+                        "faceValue": 100,
+                        "couponRate": 0.05,
+                        "issueDate": "2023-01-01",
+                        "maturityDate": "2028-01-01",
+                        "settlementDate": "2023-01-01",
+                        "frequency": "%s",
+                        "dayCountConvention": "THIRTY_360"
+                      },
+                      "marketYield": 0.05,
+                      "referenceDemand": 100,
+                      "referencePrice": 100,
+                      "elasticity": 1
+                    }
+                    """.formatted(frequency);
+            mockMvc.perform(post("/api/v1/bonds/valuation-demand")
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content(valuationDemand))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.dirtyPrice").value(100.0))
+                    .andExpect(jsonPath("$.cleanPrice").value(100.0));
+        }
+    }
+
+    @Test
+    void rejectsYtmWhenSettlementLeavesNoPositiveTimeCashFlow() throws Exception {
+        String bondSettlingAtMaturity = VALID_BOND
+                .replace("\"settlementDate\": \"2023-04-01\"", "\"settlementDate\": \"2024-01-01\"");
+
+        mockMvc.perform(post("/api/v1/bonds/ytm")
+                        .param("targetPrice", "105")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(bondSettlingAtMaturity))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.error").isString());
     }
 
     @Test
