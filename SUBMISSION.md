@@ -6,7 +6,7 @@ Institution & Roll Identifier: Anna University, MIT Campus | 2023503023
 
 GitHub Repository Link: https://github.com/Selvam102005/bond-pricing-engine
 
-Target Commit Hash: 35df846a064e77ede0ad54be88c60f9f38ac6826
+Target Commit Hash: 3b7f245101806a8c6793777fddc80236991ae8a6
 
 # 1. Problem Definition
 
@@ -32,10 +32,12 @@ Tests verify clean price plus accrued interest equals dirty price at the impleme
 
 JMH 1.37 measured four service operations across annual, semiannual, and quarterly one-, ten-, and thirty-year fixtures. Configuration was two 1-second warm-ups, three 1-second measurements, two forks, and one thread. The result contains both average time and throughput. The run used OpenJDK/Temurin 25.0.2 and Maven 3.10.2 on Windows NT 10.0 build 26200, reported as Windows 11 by Maven; the CPU was an AMD Ryzen 5 5600H. Representative average times were annual `bondPrice`: 0.281, 3.911, and 12.558 µs/op for short, medium, and long; annual long `ytm`: 56.024 µs/op; quarterly long `completeValuation`: 121.392 µs/op; and quarterly long `ytm`: 287.702 µs/op. Quarterly-medium `demand` was high variance at 8.263 ± 54.318 µs/op. These are service-level microbenchmarks, not HTTP throughput or production-load measurements.
 
+The checked-in benchmark JSON does not record the source commit, so these measurements cannot be attributed to a specific revision from the available artifact.
+
 # 7. Trade-Off Analysis & Scalability Limits
 
-The scope is fixed-rate, non-amortizing bonds with annual, semiannual, or quarterly coupons and ACT/365, ACT/ACT, or US 30/360. `BigDecimal` supports monetary accumulation, but fractional powers and parts of YTM use `double`. Iterative YTM is flexible but costs more as cash-flow count grows. Constant elasticity is transparent but assumption-driven. There is no live market data, database persistence, or HTTP load testing. Longer maturities, more frequent coupons, and concurrent requests increase cash-flow and numerical work. Future improvements could add calendars, more bond types, persistence, and load testing.
+The scope is fixed-rate, non-amortizing bonds with annual, semiannual, or quarterly coupons and ACT/365, ACT/ACT, or US 30/360. `BigDecimal` supports monetary accumulation, while fractional powers and parts of YTM use `double`; iterative YTM costs more as cash-flow count grows. A concrete 10× scenario is ten times the request rate and ten times the cash flows per request: a 30-year quarterly benchmark fixture grows from about 120 to 1,200 flows, the engine's supported maximum. Aggregate flow work would rise about 100×. Cash-flow generation and schedule creation scale with flow count; certified `BigDecimal` logarithm/exponential calculations add CPU and allocation cost; repeated repricing makes YTM the likely bottleneck. Proposed, not implemented: cap request size, flow count, and concurrency; use a bounded worker pool with backpressure; cache immutable schedule data; and horizontally scale stateless API instances. These capacities have not been load-tested. Constant elasticity is transparent but assumption-driven; no HTTP load testing has been performed. There is no live market data or database persistence; calendars and additional bond types remain future work.
 
 # 8. AI Assistance Audit Log
 
-AI coding assistance was used to inspect project structure and formulas, identify financial calculation risks, suggest test cases, implement REST and workflow behavior, structure JMH benchmarks, and draft documentation. During development, an initial implementation omitted principal repayment from the maturity cash flow. This understated bond value and broke valuation correctness because the final payment contained coupon but not face value. The defect was identified during review/testing, the production cash-flow generation was corrected to add principal at maturity, and regression coverage was added in `includesPrincipalAndFinalStubForIrregularMaturity` and maturity-settlement tests. The current automated suite confirms the corrected behavior.
+ChatGPT (GPT-6) and OpenAI Codex CLI 0.174.0 were used to inspect project structure and formulas, identify financial calculation risks, suggest tests, implement REST and workflow behavior, structure JMH benchmarks, and draft documentation. During development, an initial implementation omitted principal repayment from the maturity cash flow, understating bond value because the final payment lacked face value. Review/testing identified the defect; cash-flow generation was corrected to add principal at maturity, with regression coverage in `includesPrincipalAndFinalStubForIrregularMaturity` and maturity-settlement tests. The current automated suite confirms the correction.
