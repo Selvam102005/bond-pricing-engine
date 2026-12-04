@@ -1,3 +1,13 @@
+Problem 1 – High-Precision Bond Pricing Engine
+
+Candidate Name: Selvam S
+
+Institution & Roll Identifier: Anna University, MIT Campus | 2023503023
+
+GitHub Repository Link: https://github.com/Selvam102005/bond-pricing-engine
+
+Target Commit Hash: cb54ee1fd88af1f82fd027ef5b1ad39533a398dc
+
 # 1. Problem Definition
 
 Bond valuation requires deterministic cash-flow generation, discounting, accrued-interest handling, and careful day-count conventions. Small convention errors can change price, yield, and demand results, so the calculation rules must be explicit and testable.
